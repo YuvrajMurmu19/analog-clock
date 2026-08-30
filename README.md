@@ -7,7 +7,4 @@ Real-time clock
 Clean and simple UI
 Responsive design
 Built with vanilla HTML, CSS, and JavaScript
-Technologies Used
-HTML
-CSS
-JavaScript
+
